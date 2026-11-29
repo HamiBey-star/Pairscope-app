@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "entries": [
   {
    "s": "Bow",
@@ -201,6 +201,17 @@
    "o": "pending",
    "p0": 0.0001888,
    "l0": 31428
+  },
+  {
+   "s": "LINEAGTAVI",
+   "c": "solana",
+   "a": "DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump",
+   "d": "2026-11-29",
+   "rs": 41,
+   "why": "Launched under 1 hour ago; Below-average liquidity ($40.9K); Volume 26x liquidity",
+   "o": "pending",
+   "p0": 0.0001206,
+   "l0": 40932
   }
  ]
 }
