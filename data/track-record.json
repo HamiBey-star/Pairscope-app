@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "entries": [
   {
    "s": "Bow",
@@ -247,6 +247,17 @@
    "o": "pending",
    "p0": 0.00008449,
    "l0": 19680
+  },
+  {
+   "s": "STC",
+   "c": "solana",
+   "a": "FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump",
+   "d": "2026-12-08",
+   "rs": 40,
+   "why": "Launched under 1 hour ago; Low liquidity ($13.0K); Volume 29x liquidity",
+   "o": "pending",
+   "p0": 0.00004383,
+   "l0": 13019
   }
  ]
 }
