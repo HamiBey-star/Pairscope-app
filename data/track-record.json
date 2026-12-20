@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "entries": [
   {
    "s": "Bow",
@@ -269,9 +269,10 @@
    "d": "2026-12-10",
    "rs": 42,
    "why": "Launched under 1 hour ago; Low liquidity ($14.1K); Price moved over 50% in the last hour",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00004681,
-   "l0": 14068
+   "l0": 14068,
+   "oc": "2026-12-20"
   },
   {
    "s": "RTM",
