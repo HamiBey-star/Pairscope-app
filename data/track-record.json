@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "entries": [
   {
    "s": "Bow",
@@ -341,9 +341,10 @@
    "d": "2026-12-16",
    "rs": 48,
    "why": "Less than 24 hours old; Low liquidity ($19.4K); Price moved over 200% in 24h",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00009004,
-   "l0": 19369
+   "l0": 19369,
+   "oc": "2026-12-23"
   },
   {
    "s": "RiskOn",
@@ -352,9 +353,10 @@
    "d": "2026-12-16",
    "rs": 42,
    "why": "Launched under 1 hour ago; Low liquidity ($13.7K); Price moved over 50% in the last hour",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00005536,
-   "l0": 13730
+   "l0": 13730,
+   "oc": "2026-12-23"
   },
   {
    "s": "HALO",
