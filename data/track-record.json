@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {
    "s": "Bow",
@@ -258,9 +258,10 @@
    "d": "2026-12-08",
    "rs": 40,
    "why": "Launched under 1 hour ago; Low liquidity ($13.0K); Volume 29x liquidity",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00004383,
-   "l0": 13019
+   "l0": 13019,
+   "oc": "2026-12-25"
   },
   {
    "s": "PIXIE",
@@ -365,9 +366,10 @@
    "d": "2026-12-18",
    "rs": 42,
    "why": "Launched under 1 hour ago; Low liquidity ($14.7K); Price moved over 50% in the last hour",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00005375,
-   "l0": 14748
+   "l0": 14748,
+   "oc": "2026-12-25"
   },
   {
    "s": "INUTILITY",
