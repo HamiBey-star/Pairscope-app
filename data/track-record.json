@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "entries": [
   {
    "s": "Bow",
@@ -402,9 +402,10 @@
    "d": "2026-12-22",
    "rs": 48,
    "why": "Less than 24 hours old; Low liquidity ($17.8K); Price moved over 200% in 24h",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00007194,
-   "l0": 17795
+   "l0": 17795,
+   "oc": "2026-12-29"
   },
   {
    "s": "PQSOL",
@@ -449,6 +450,28 @@
    "o": "pending",
    "p0": 0.00005522,
    "l0": 14402
+  },
+  {
+   "s": "DCAY",
+   "c": "solana",
+   "a": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ",
+   "d": "2026-12-29",
+   "rs": 38,
+   "why": "Launched under 1 hour ago; Low liquidity ($14.0K); Price moved over 200% in 24h",
+   "o": "pending",
+   "p0": 0.001143,
+   "l0": 14002
+  },
+  {
+   "s": "Max",
+   "c": "solana",
+   "a": "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump",
+   "d": "2026-12-29",
+   "rs": 40,
+   "why": "Less than 24 hours old; Low liquidity ($17.2K); Volume 31x liquidity",
+   "o": "pending",
+   "p0": 0.00006872,
+   "l0": 17211
   }
  ]
 }
