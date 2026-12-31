@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "entries": [
   {
    "s": "Bow",
@@ -414,9 +414,10 @@
    "d": "2026-12-24",
    "rs": 48,
    "why": "Less than 24 hours old; Low liquidity ($17.1K); Price moved over 200% in 24h",
-   "o": "pending",
+   "o": "down50",
    "p0": 0.00007683,
-   "l0": 17089
+   "l0": 17089,
+   "oc": "2026-12-31"
   },
   {
    "s": "zMeme",
